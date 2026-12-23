@@ -43,9 +43,9 @@
         <p class="govuk-body">@messages("ivSuccess.agent.paragraph2")</p>
         <p class="govuk-body">@messages("ivSuccess.agent.paragraph3")</p>
 
-       <p class="govuk-body">@messages("ivSuccess.agent.paragraph4") <a href="@config.estatesContinueUrl">@messages("ivSuccess.agent.continueLink")</a>.</p>
+       <p class="govuk-body">@messages("ivSuccess.agent.paragraph4") <a class="govuk-link" href="@config.estatesContinueUrl">@messages("ivSuccess.agent.continueLink")</a>.</p>
 
-        <p class="govuk-body">@messages("ivSuccess.agent.paragraph5") <a href="https://www.gov.uk/government/organisations/hm-revenue-customs/contact/bereavement-and-deceased-estate" target="_blank" rel="noopener noreferrer">@messages("ivSuccess.contactLink")</a>.</p>
+        <p class="govuk-body">@messages("ivSuccess.agent.paragraph5") <a class="govuk-link" href="https://www.gov.uk/government/organisations/hm-revenue-customs/contact/bereavement-and-deceased-estate" target="_blank" rel="noopener noreferrer">@messages("ivSuccess.contactLink")</a>.</p>
 
     } else {
 
@@ -55,7 +55,7 @@
             )
 
             <p class="govuk-body">@messages("ivSuccess.no.agent.paragraph1")</p>
-            <p class="govuk-body">@messages("ivSuccess.no.agent.paragraph2") <a href="https://www.gov.uk/government/organisations/hm-revenue-customs/contact/bereavement-and-deceased-estate" target="_blank" rel="noopener noreferrer">@messages("ivSuccess.contactLink")</a>.</p>
+            <p class="govuk-body">@messages("ivSuccess.no.agent.paragraph2") <a class="govuk-link" href="https://www.gov.uk/government/organisations/hm-revenue-customs/contact/bereavement-and-deceased-estate" target="_blank" rel="noopener noreferrer">@messages("ivSuccess.contactLink")</a>.</p>
 
             @formHelper(action = routes.IvSuccessController.onSubmit(), Symbol("autoComplete") -> "off") {
                 @submitButton(Some(messages("site.continue")))
